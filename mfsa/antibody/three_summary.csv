@@ -1,0 +1,6 @@
+﻿arm,acc,perfect,new_single,named_any,named_pair,swap_any,swap_pair,undo_any,undo_pair,unique_any,unique_pair
+full,1.0,32,0,0,0,0,0,0,0,0,0
+typed,1.0,32,25,10,1,0,0,0,0,0,0
+limited_full,0.8802083333333334,1,0,0,0,0,0,0,0,0,0
+limited,0.9817708333333333,27,24,22,6,22,6,14,5,10,0
+limited_old,0.9557291666666666,19,0,0,0,0,0,0,0,0,0

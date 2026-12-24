@@ -1,0 +1,11 @@
+*.npz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/
+runs/
+raw/
+persistence/
+selective/
+three/
+.venv/
