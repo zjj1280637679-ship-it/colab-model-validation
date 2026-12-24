@@ -20,6 +20,8 @@
 
 ## 复核与复现
 
+[在 Colab 打开 CPU 笔记本](https://colab.research.google.com/github/zjj1280637679-ship-it/colab-model-validation/blob/main/notebooks/mfsa_cpu.ipynb) · [查看笔记本源码](../notebooks/mfsa_cpu.ipynb)。笔记本锁定本批数据及代码的提交，核验原始文件，绘制两组对照并重训一个种子。
+
 在仓库根目录运行。前两条不需要 NumPy、GPU 或模型权重。
 
 ```bash

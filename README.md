@@ -2,6 +2,12 @@
 
 可复用的三个 Colab Notebook，附可追溯 JSON 证据及运行时释放步骤。不分发模型权重，不承诺免费 GPU。
 
+## MFSA · 可控代数与符号学习
+
+[研究首页](mfsa/README.md) · [实验结果](mfsa/docs/findings.md) · [待验证假说](mfsa/docs/next.md) · [CPU 笔记本](notebooks/mfsa_cpu.ipynb) · [在 Colab 打开](https://colab.research.google.com/github/zjj1280637679-ship-it/colab-model-validation/blob/main/notebooks/mfsa_cpu.ipynb)
+
+独立的 CPU 研究，包含离散通信、自主命名、定向纠错和旧词替代四组实验。可在仓库根目录执行 `python3 mfsa/verify_results.py` 核对已发布数据，无需 GPU、模型权重或第三方包。下方 BF16 验证与设备要求适用于原有三个模型。
+
 ## 本轮结论与边界
 
 - **Qwen：主生成路径 BF16 通过，MTP 辅助分支未加载/未启用；未验证视觉输入和长上下文。** 三项文本生成完成：中文解释、17×23=391、`square(x)`。已加载 27,356,728,560 个 BF16 CUDA 参数；checkpoint 多出的 15 个 BF16 MTP 张量共 424,699,392 参数，header/meta key 审计无其他缺失和形状差异。不宣称全部权重加载或速度优化。
