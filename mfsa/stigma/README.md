@@ -59,3 +59,7 @@ python3 after_cost.py
 ## 探索性续训：撤销代价后是否保留新词
 
 看到四组结果后，另从 64 个负评加成本的最终权重分出两路。两路都保持负面评价语料，使用全新的 Adam（学习率 0.001），一组撤去选用旧名 1 的直接代价、另一组保留，持续 200 步。两路都没有恢复命名监督。仅就此前已稳定占位的 18 次，分别在续训的 150 和 200 步核查，要求用同一个新词且全部 16 题正确。撤去成本后有 17/18 保留新名，保留成本时也有 17/18。此检查只覆盖短期，不能推断永久改变。重新训练后 128 个分支的模型保存在 persistence 目录，after_cost.csv 为逐次结果。用 python3 after_cost.py --check 重放核验，去掉 --check 参数会重训这部分。此续训着眼于行为保留，没有估计自然传播或代际遗传。
+
+## 后续闭合对照（1A–1D）
+
+针对上述 `neutral_cost` 缺失续训对照、200 步短周期、可回看前缀直通及 `q_sep=0.05` 标签平衡四项混淆，补充实验与完整数据归档于 [CLOSURE.md](CLOSURE.md)（训练脚本 [closure.py](closure.py)，离线核验 [verify_closure.py](verify_closure.py)，汇总 [closure_summary.json](closure_summary.json) 及 10 个 `closure_*.csv`）。历史 CSV 未作改动。
