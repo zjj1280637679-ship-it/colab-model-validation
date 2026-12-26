@@ -1,0 +1,13 @@
+*.onnx
+*.so
+*.gguf
+*.npy
+*.tmp
+*.temp
+alt/*.zip
+fine/private/cache/
+fine/private/buffalo/
+fine/private/*.csv
+rerun.*/
+direct/_direct_report.html
+direct/*.pdf

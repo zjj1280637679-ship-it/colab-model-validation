@@ -1,0 +1,4 @@
+# Keep the recorded checksums valid on Windows clones too.
+* -text
+*.png binary
+*.pdf binary

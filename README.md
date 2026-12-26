@@ -2,6 +2,12 @@
 
 可复用的三个 Colab Notebook，附可追溯 JSON 证据及运行时释放步骤。不分发模型权重，不承诺免费 GPU。
 
+## 视觉记忆与合成人脸重建
+
+[实验首页](face_memory/README.md) · [中文报告](face_memory/report.pdf) · [原始结果](face_memory/direct/score/raw.csv) · [端到端结果](face_memory/direct/native_score/raw.csv) · [复现说明](face_memory/REPRODUCE.md)
+
+这项独立的 CPU 实验比较关闭显式推理后，定性文字、数字句子和代码如何传递局部视觉估计。固定初始估计时，数字句子与代码组逐次得到相同结果。直接看图建模时，18 批重建均未区分同批的 16 张脸。可离线复核，无需 GPU 或模型权重。
+
 ## MFSA · 可控代数与符号学习
 
 [研究首页](mfsa/README.md) · [实验结果](mfsa/docs/findings.md) · [待验证假说](mfsa/docs/next.md) · [CPU 笔记本](notebooks/mfsa_cpu.ipynb) · [在 Colab 打开](https://colab.research.google.com/github/zjj1280637679-ship-it/colab-model-validation/blob/main/notebooks/mfsa_cpu.ipynb)

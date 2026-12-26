@@ -1,0 +1,14 @@
+Original canonical_face_model.obj from MediaPipe by The MediaPipe Authors, Apache License 2.0.
+https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model.obj
+A copy is stored as fine/assets/head.obj. The synthetic face observations and rendered examples were modified with added faces, procedural surface shading and ten shape controls in model.py/raster.cpp.
+No pretrained weights are included. Model sources:
+https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface
+https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+https://github.com/deepinsight/insightface/blob/master/python-package/docs/model_zoo.md
+InsightFace buffalo_l pretrained weights are for noncommercial research. Consult the source terms before separate download/use.
+
+Model used for constrained observations and responses: Qwen3-VL-2B-Instruct, Q4_K_M (unsloth), Q8_0 image projector (ggml-org).
+https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+https://huggingface.co/unsloth/Qwen3-VL-2B-Instruct-GGUF
+https://huggingface.co/ggml-org/Qwen3-VL-2B-Instruct-GGUF
+https://github.com/ggml-org/llama.cpp/releases/tag/b8413

@@ -1,0 +1,41 @@
+build: 8413 (8ced5f41f) with GNU 11.4.0 for Linux x86_64
+llama_model_loader: loaded meta data with 42 key-value pairs and 310 tensors from Qwen3-VL-2B-Instruct-Q4_K_M.gguf (version GGUF V3 (latest))
+print_info: arch                  = qwen3vl
+srv    load_model: loaded multimodal model, 'mmproj-Qwen3-VL-2B-Instruct-Q8_0.gguf'
+srv          init: init: chat template, thinking = 0
+slot      release: id  3 | task 3 | stop processing: n_tokens = 974, truncated = 0
+slot      release: id  4 | task 2 | stop processing: n_tokens = 991, truncated = 0
+slot      release: id  3 | task 203 | stop processing: n_tokens = 1219, truncated = 0
+slot      release: id  4 | task 221 | stop processing: n_tokens = 1219, truncated = 0
+slot      release: id  0 | task 6 | stop processing: n_tokens = 1272, truncated = 0
+slot      release: id  1 | task 5 | stop processing: n_tokens = 1272, truncated = 0
+slot      release: id  3 | task 383 | stop processing: n_tokens = 974, truncated = 0
+slot      release: id  5 | task 0 | stop processing: n_tokens = 1350, truncated = 0
+slot      release: id  2 | task 4 | stop processing: n_tokens = 1367, truncated = 0
+slot      release: id  0 | task 512 | stop processing: n_tokens = 1475, truncated = 0
+slot      release: id  1 | task 513 | stop processing: n_tokens = 1475, truncated = 0
+slot      release: id  3 | task 581 | stop processing: n_tokens = 1219, truncated = 0
+slot      release: id  5 | task 594 | stop processing: n_tokens = 1507, truncated = 0
+slot      release: id  2 | task 613 | stop processing: n_tokens = 1507, truncated = 0
+slot      release: id  4 | task 401 | stop processing: n_tokens = 1272, truncated = 0
+slot      release: id  5 | task 777 | stop processing: n_tokens = 974, truncated = 0
+slot      release: id  4 | task 911 | stop processing: n_tokens = 1475, truncated = 0
+slot      release: id  5 | task 976 | stop processing: n_tokens = 1219, truncated = 0
+slot      release: id  0 | task 694 | stop processing: n_tokens = 1274, truncated = 0
+slot      release: id  4 | task 1090 | stop processing: n_tokens = 974, truncated = 0
+slot      release: id  1 | task 695 | stop processing: n_tokens = 1367, truncated = 0
+slot      release: id  0 | task 1205 | stop processing: n_tokens = 1475, truncated = 0
+slot      release: id  3 | task 764 | stop processing: n_tokens = 1382, truncated = 0
+slot      release: id  2 | task 796 | stop processing: n_tokens = 1384, truncated = 0
+slot      release: id  4 | task 1287 | stop processing: n_tokens = 1219, truncated = 0
+slot      release: id  1 | task 1302 | stop processing: n_tokens = 1507, truncated = 0
+slot      release: id  0 | task 1386 | stop processing: n_tokens = 1507, truncated = 0
+slot      release: id  3 | task 1385 | stop processing: n_tokens = 974, truncated = 0
+slot      release: id  2 | task 1420 | stop processing: n_tokens = 1507, truncated = 0
+slot      release: id  5 | task 1156 | stop processing: n_tokens = 1272, truncated = 0
+slot      release: id  0 | task 1585 | stop processing: n_tokens = 1219, truncated = 0
+slot      release: id  2 | task 1666 | stop processing: n_tokens = 1475, truncated = 0
+slot      release: id  4 | task 1470 | stop processing: n_tokens = 1273, truncated = 0
+slot      release: id  1 | task 1484 | stop processing: n_tokens = 1350, truncated = 0
+HTTP 200 responses in this server log:
+34

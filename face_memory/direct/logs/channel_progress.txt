@@ -1,0 +1,17 @@
+SANITY ('23681', {'completion_tokens': 5, 'prompt_tokens': 135, 'total_tokens': 140}, {'cache_n': 0, 'prompt_n': 135, 'prompt_ms': 1080.802, 'prompt_per_token_ms': 8.00594074074074, 'prompt_per_second': 124.90724480524649, 'predicted_n': 5, 'predicted_ms': 185.207, 'predicted_per_token_ms': 37.041399999999996, 'predicted_per_second': 26.99681977463055})
+DONE 18 10.7
+DONE 36 16.7
+DONE 54 22.6
+DONE 72 28.4
+DONE 90 36.0
+DONE 108 42.3
+DONE 126 48.4
+DONE 144 54.9
+DONE 162 61.0
+DONE 180 67.2
+DONE 198 73.9
+DONE 216 80.5
+DONE 234 88.4
+DONE 252 94.7
+DONE 270 105.2
+DONE 288 112.3

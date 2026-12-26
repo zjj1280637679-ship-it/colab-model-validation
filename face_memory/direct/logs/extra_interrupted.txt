@@ -1,0 +1,17 @@
+12 25.85
+24 31.65
+36 37.26
+48 42.63
+60 47.54
+72 53.27
+84 58.48
+96 65.16
+108 70.22
+120 75.35
+132 80.02
+144 84.77
+156 89.39
+168 94.4
+180 100.13
+http.client.RemoteDisconnected: Remote end closed connection without response
+server_job.sh: line 10:     8 Killed                  bash boot.sh > /tmp/"$1"_server.log 2>&1
